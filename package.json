@@ -10,5 +10,6 @@
     "typescript": "^5"
   },
   "scripts": {
+    "env": "bun run scripts/copyEnv.ts"
   }
 }
